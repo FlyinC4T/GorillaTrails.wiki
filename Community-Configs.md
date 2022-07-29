@@ -1,0 +1,1 @@
+Have fun pasting your configuration if you want (lol)
